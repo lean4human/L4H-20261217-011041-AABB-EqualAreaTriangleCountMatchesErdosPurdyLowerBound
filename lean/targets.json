@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011041-AABB-EqualAreaTriangleCountMatchesErdosPurdyLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "59bfbb32ad287888b3b08cd993188d260412f90e9dfea6b5f7e0400eb904463e",
+      "source": {
+        "revision": "3c37041f7c452fff2963f98a43a50e5b398a05c0",
+        "path": "README.md",
+        "sha256": "7fed18eb048c0ed039a3be39e9e3edbd1cdd29573fff4342c04c74352284eaa1",
+        "authors": [
+          "Roel Apfelbaum",
+          "Micha Sharir"
+        ],
+        "locator": "Apfelbaum and Sharir, arXiv:1001.4764v1, Section 2, final Discussion paragraph on PDF p. 9, last sentence, read with the first paragraph of Section 1 and reference [4].",
+        "prior_credit": "A. Oppenheim posed the planar equal-positive-area problem. Paul Erdős and George Purdy established the near-quadratic lower bound and the original upper bound in 1971. Orit E. Raz and Micha Sharir improved the general upper bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $g(n)$ be the maximum, over all sets of $n$ distinct points in the plane and all common areas $A>0$, of the number of triangles of area $A$ with vertices in the set. Apfelbaum and Sharir suggested that the growth could match the Erdős–Purdy lower bound. The conjectural order of growth is $$g(n)=\\Theta(n^2\\log\\log n)\\qquad(n\\to\\infty).$$ Equivalently, there are constants $c,C>0$ such that $c n^2\\log\\log n\\le g(n)\\le C n^2\\log\\log n$ for all sufficiently large integers $n$.",
+          "title": "Apfelbaum and Sharir’s conjectural growth rate for equal-area triangles",
+          "value": "This makes a proposed answer to the planar counting problem precise and isolates whether the lattice lower bound gives the correct order for arbitrary finite point sets."
+        },
+        "zh": {
+          "statement": "在所有由 $n$ 个不同平面点组成的点集以及所有公共面积 $A>0$ 中，令 $g(n)$ 为顶点取自该点集且面积为 $A$ 的三角形数目的最大值。Apfelbaum 和 Sharir 提出，其增长阶或许与 Erdős–Purdy 下界相同。所猜测的增长阶为 $$g(n)=\\Theta(n^2\\log\\log n)\\qquad(n\\to\\infty).$$ 等价地，存在常数 $c,C>0$，使得对所有充分大的整数 $n$ 都有 $c n^2\\log\\log n\\le g(n)\\le C n^2\\log\\log n$。",
+          "title": "Apfelbaum 和 Sharir 关于等面积三角形计数增长阶的猜想",
+          "value": "将平面计数问题的一个拟议答案写成可证明或否证的命题，明确检验格点构造的下界是否给出任意有限点集上极值计数的正确增长阶。"
+        }
+      }
+    }
+  }
 }
